@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Loader</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+    <header>
+        <h1><i class="fa-solid fa-camera icon" style="margin-right: 15px;"></i>Image Loader</h1>
+        <form id="form">
+            <input type="search" id="search" placeholder="Enter for Images">
+            <button id="searchbtn">Search</button>
+            <button id="resetBtn">Reset</button>
+        </form>
+    </header>
+
+    <hr>
+
+    <div id="search-result"></div>
+    <button id="showmorebtn">Show More</button>
+
+    <div id="lightbox" class="hidden">
+        <div id="lightbox-content">
+            <span id="lightbox-close">&times;</span>
+            <img id="lightbox-image" src="" alt="" />
+            <p id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Image Loader | Built with ❤️ by <a href="#">Karthik</a></p><br>
+        <p><i class="fa-brands fa-github"></i> <a href="#">GitHub</a> |
+            <i class="fa-brands fa-linkedin"></i> <a href="#">LinkedIn</a>
+        </p>
+    </footer>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
